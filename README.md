@@ -7,4 +7,6 @@ Install these packages before install this repository:
 
 ## Installation
 Run this command on your terminal to install:
-```curl -fsSL https://raw.githubusercontent.com/ViniUme/dotfiles/refs/heads/main/install.sh | sh```
+```
+curl -fsSL https://raw.githubusercontent.com/ViniUme/dotfiles/refs/heads/main/install.sh | sh
+```
