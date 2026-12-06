@@ -10,5 +10,3 @@ export HTTPS_PROXY="hhttp://<hostname>:<port>"
 export FTP_PROXY="http://<hostname>:<port>"
 export NO_PROXY="127.0.0.1,localhost,::1"
 
-source ~/.dotfiles/scripts/proxy.sh
-env | grep -i proxy
